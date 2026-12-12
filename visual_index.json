@@ -1,0 +1,34 @@
+{
+  "archive": "Poetry with Plants",
+  "scope": "pilot",
+  "publication_status": "pending",
+  "images": [
+    {
+      "filename": "P01.png",
+      "relative_path": "Visual/P01.png",
+      "url": "https://alestehlick.github.io/poetry-with-plants-visual/Visual/P01.png",
+      "format": "PNG",
+      "width_px": 799,
+      "height_px": 590,
+      "sha256": "879c21e32629e857647529603ad76acd3402e9efd9f1f7db64d6d84c9007a4ca"
+    },
+    {
+      "filename": "D01.png",
+      "relative_path": "Visual/D01.png",
+      "url": "https://alestehlick.github.io/poetry-with-plants-visual/Visual/D01.png",
+      "format": "PNG",
+      "width_px": 1400,
+      "height_px": 850,
+      "sha256": "e644668a61f9bd2744fc47650328d2081ce5c4b0547b9de6f5c11fed58a3bf65"
+    },
+    {
+      "filename": "S01.png",
+      "relative_path": "Visual/S01.png",
+      "url": "https://alestehlick.github.io/poetry-with-plants-visual/Visual/S01.png",
+      "format": "PNG",
+      "width_px": 1400,
+      "height_px": 810,
+      "sha256": "ae837e92961a8f2804bcb0090fbdcd21f21459cad13a268103f71d5ad076e0f1"
+    }
+  ]
+}
