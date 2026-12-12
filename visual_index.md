@@ -1,6 +1,6 @@
 # Poetry with Plants — Visual Index
 
-Pilot edition. The three URLs below are reserved for publication and have yet to be verified.
+Pilot edition. This index covers the three illustrations selected for the ChatGPT embedding test.
 
 Match the filename in the curriculum to its direct image URL.
 
