@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://alestehlick.github.io/poetry-with-plants-visual/sitemap.xml
